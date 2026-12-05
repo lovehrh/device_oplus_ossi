@@ -1,3 +1,3 @@
-PRODUCT_MAKEFILES := $(LOCAL_DIR)/twrp_ossi.mk
+PRODUCT_MAKEFILES := device/oplus/ossi/twrp_ossi.mk
 
-COMMON_LUNCH_CHOICES := twrp_ossi-eng twrp_ossi-userdebug twrp_ossi-user
+COMMON_LUNCH_CHOICES := twrp_ossi-eng
